@@ -1,0 +1,6 @@
+id=gale_bt_fix
+name=Poco C65 Bluetooth Audio AIDL VINTF Fix
+version=1.0
+versionCode=1
+author=local
+description=Declares android.hardware.bluetooth.audio V4 AIDL HAL in VINTF
